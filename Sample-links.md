@@ -2,7 +2,7 @@
 
 ## .apk
 
-* [APKGolf_signed-release.apk](files/apk/APKGolf_signed-release.apk)
+* [APKGolf_signed-release.apk](files/apk/APKGolf_signed-release.apk)  
 Small apk from [ApkGolf](https://github.com/fractalwrench/ApkGolf)
 
 ## .zip
@@ -19,6 +19,19 @@ Small apk from [ApkGolf](https://github.com/fractalwrench/ApkGolf)
 * [testzip.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.abcdefghi.zip](files/zip/testzip.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.abcdefghi.zip)
 * [testzip.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.abcdefghi.abcdefghij.zip](files/zip/testzip.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.abcdefghi.abcdefghij.zip)
 
+## .tgz
+
+* [testtgz.tgz](files/tgz/testtgz.tgz)
+* [testtgz.a.tgz](files/tgz/testtgz.a.tgz)
+* [testtgz.a.ab.tgz](files/tgz/testtgz.a.ab.tgz)
+* [testtgz.a.ab.abc.tgz](files/tgz/testtgz.a.ab.abc.tgz)
+* [testtgz.a.ab.abc.abcd.tgz](files/tgz/testtgz.a.ab.abc.abcd.tgz)
+* [testtgz.a.ab.abc.abcd.abcde.tgz](files/tgz/testtgz.a.ab.abc.abcd.abcde.tgz)
+* [testtgz.a.ab.abc.abcd.abcde.abcdef.tgz](files/tgz/testtgz.a.ab.abc.abcd.abcde.abcdef.tgz)
+* [testtgz.a.ab.abc.abcd.abcde.abcdef.abcdefg.tgz](files/tgz/testtgz.a.ab.abc.abcd.abcde.abcdef.abcdefg.tgz)
+* [testtgz.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.tgz](files/tgz/testtgz.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.tgz)
+* [testtgz.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.abcdefghi.tgz](files/tgz/testtgz.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.abcdefghi.tgz)
+* [testtgz.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.abcdefghi.abcdefghij.tgz](files/tgz/testtgz.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.abcdefghi.abcdefghij.tgz)
 
 ## .pdf
 
