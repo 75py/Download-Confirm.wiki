@@ -2,6 +2,7 @@
 
 ## .zip
 
+* [testzip.zip](files/zip/testzip.zip)
 * [testzip.a.zip](files/zip/testzip.a.zip)
 * [testzip.a.ab.zip](files/zip/testzip.a.ab.zip)
 * [testzip.a.ab.abc.zip](files/zip/testzip.a.ab.abc.zip)
@@ -16,6 +17,7 @@
 
 ## .pdf
 
+* [testpdf.pdf](files/pdf/testpdf.pdf)
 * [testpdf.a.pdf](files/pdf/testpdf.a.pdf)
 * [testpdf.a.ab.pdf](files/pdf/testpdf.a.ab.pdf)
 * [testpdf.a.ab.abc.pdf](files/pdf/testpdf.a.ab.abc.pdf)
