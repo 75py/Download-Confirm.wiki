@@ -1,5 +1,10 @@
 # Sample links
 
+## .apk
+
+* [APKGolf_signed-release.apk](files/apk/APKGolf_signed-release.apk)
+Small apk from [ApkGolf](https://github.com/fractalwrench/ApkGolf)
+
 ## .zip
 
 * [testzip.zip](files/zip/testzip.zip)
