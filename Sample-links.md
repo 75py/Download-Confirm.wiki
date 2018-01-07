@@ -33,6 +33,20 @@ Small apk from [ApkGolf](https://github.com/fractalwrench/ApkGolf)
 * [testtgz.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.abcdefghi.tgz](files/tgz/testtgz.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.abcdefghi.tgz)
 * [testtgz.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.abcdefghi.abcdefghij.tgz](files/tgz/testtgz.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.abcdefghi.abcdefghij.tgz)
 
+## .gz
+
+* [testpdf.pdf.gz](files/gz/testpdf.pdf.gz)
+* [testpdf.a.pdf.gz](files/gz/testpdf.a.pdf.gz)
+* [testpdf.a.ab.pdf.gz](files/gz/testpdf.a.ab.pdf.gz)
+* [testpdf.a.ab.abc.pdf.gz](files/gz/testpdf.a.ab.abc.pdf.gz)
+* [testpdf.a.ab.abc.abcd.pdf.gz](files/gz/testpdf.a.ab.abc.abcd.pdf.gz)
+* [testpdf.a.ab.abc.abcd.abcde.pdf.gz](files/gz/testpdf.a.ab.abc.abcd.abcde.pdf.gz)
+* [testpdf.a.ab.abc.abcd.abcde.abcdef.pdf.gz](files/gz/testpdf.a.ab.abc.abcd.abcde.abcdef.pdf.gz)
+* [testpdf.a.ab.abc.abcd.abcde.abcdef.abcdefg.pdf.gz](files/gz/testpdf.a.ab.abc.abcd.abcde.abcdef.abcdefg.pdf.gz)
+* [testpdf.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.pdf.gz](files/gz/testpdf.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.pdf.gz)
+* [testpdf.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.abcdefghi.pdf.gz](files/gz/testpdf.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.abcdefghi.pdf.gz)
+* [testpdf.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.abcdefghi.abcdefghij.pdf.gz](files/gz/testpdf.a.ab.abc.abcd.abcde.abcdef.abcdefg.abcdefgh.abcdefghi.abcdefghij.pdf.gz)
+
 ## .pdf
 
 * [testpdf.pdf](files/pdf/testpdf.pdf)
